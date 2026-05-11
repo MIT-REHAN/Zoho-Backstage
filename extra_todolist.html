@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Task Taker</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    input { margin: 5px; padding: 5px; }
+    button { padding: 5px 10px; }
+    .task { border: 1px solid #ccc; padding: 10px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+
+<h2>Task Taker</h2>
+
+<input type="text" id="name" placeholder="Name"><br>
+<input type="email" id="email" placeholder="Email"><br>
+<input type="text" id="phone" placeholder="Phone"><br>
+<input type="text" id="task" placeholder="Task"><br>
+
+<button onclick="addTask()">Submit</button>
+
+<div id="taskList"></div>
+
+<script>
+function addTask() {
+  let name = document.getElementById("name").value;
+  let email = document.getElementById("email").value;
+  let phone = document.getElementById("phone").value;
+  let task = document.getElementById("task").value;
+
+  if(name === "" || email === "" || phone === "" || task === "") {
+    alert("Please fill all fields");
+    return;
+  }
+
+  let div = document.createElement("div");
+  div.className = "task";
+
+  div.innerHTML = `
+    <p><b>Name:</b> ${name}</p>
+    <p><b>Email:</b> ${email}</p>
+    <p><b>Phone:</b> ${phone}</p>
+    <p><b>Task:</b> ${task}</p>
+    <button onclick="this.parentElement.remove()">Delete</button>
+  `;
+
+  document.getElementById("taskList").appendChild(div);
+
+  document.getElementById("name").value = "";
+  document.getElementById("email").value = "";
+  document.getElementById("phone").value = "";
+  document.getElementById("task").value = "";
+}
+</script>
+
+</body>
+</html>

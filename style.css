@@ -1,0 +1,190 @@
+* {
+  /* background-color: black; */
+
+}
+
+.navbar {
+  height: 70px;
+  background-color: white;
+}
+
+.right-gap {
+  margin-left: 700px;
+  height: 100px;
+  font-size: 20px;
+  margin-top: 10px;
+  z-index: 3;
+  color: white;
+}
+.right-gap li a {
+  color: white;
+}
+
+.b-main_one {
+  display: flex;
+}
+
+.logo_main_one {
+  margin-top: 20px;
+
+  justify-content: flex-start;
+  width: 250px;
+  height: 50px;
+  margin-left: 60px;
+}
+
+.main_body {
+    min-height: 100vh;
+      position: relative;
+  border: 1px solid black;
+  background: linear-gradient(to right, #20002c, #3d2c43);
+}
+
+/* MAIN TEXT DEATILS */
+.event-title {
+  color: #ffffff;
+  font-size: 84px;
+  font-weight: 700;
+  line-height: 1.3;
+  font-family:fantasy
+}
+
+.highlight {
+  color: orange;
+  font-family: cursive
+}
+.main_text_details {
+  margin: 120px 0 0 160px;
+  float: left;
+}
+
+/*  FORM BOOKING BOX */
+.box_main {
+  width: 500px;
+  border: 3px solid rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  padding-left: 50px;
+  height: 600px;
+  border-radius: 40px;
+  position: absolute;
+  top: 150px;
+  right: 124px;
+  
+}
+
+.box_main_sign {
+  background-color: silver;
+  height: 70px;
+  border-radius: 0px;
+  width: 100%; 
+}
+
+
+ /* ?????????? SECONDARY BODY STARTER ?????????? */
+ #sec_main-body{
+  background-color: #000000;
+   min-height: 70vh;
+  width: 100%;
+ 
+ 
+  }
+.sec_main_img{
+
+  display: flex;
+align-items: center;      
+  justify-content: center; 
+  gap: 30px;  
+ position: static; 
+  color: #ffffff;
+  position: relative;
+  top: 110px;
+      padding-bottom: 130px;
+
+}
+  .sec_main_img img{
+    width: 150px;  
+  }
+  .sec_main_img h4{
+  max-width: 700px; 
+  font-weight: 100;
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+
+  }
+  .sec_main_dash {
+   width: 1200px;
+  height: 700px;
+  display: block;
+  margin: 80px auto;   /* center + spacing */
+  position: static;
+}
+   /* <!-- ?????????? 3 SECONDARY BODY STARTER ?????????? --> */
+ #third_main-body{
+    background-color: #f1f1f1;
+    min-width: none;
+  }
+/* <!-- ?????????? 4 fourth BODY STARTER ?????????? --> */
+.trend_img{
+  border: 1px solid black;
+  width: 400px;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+
+}
+.trend_img button{
+  margin-top: 5px;
+  width: 100px;
+
+}
+.booking_trending{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+    gap: 10px;
+    
+    margin-top: 30px;
+ justify-items: center; 
+  /* justify-content: center; */
+
+
+
+}
+
+ /*  reponsice code */
+ /* <!-- ?????????? 3 SECONDARY js code design ?????????? --> */
+ .booking_head{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+
+ }
+ .task{
+border: 2px solid black;
+display: flex;
+ height: 100px;
+justify-content: space-around;
+ align-items: center;
+  font-size: 20px;  
+  width: 70%;  
+ margin:10px  auto;
+
+ }
+
+ .task button {
+  background-color: rgb(222, 82, 82);     
+  color: white;             
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.task button:hover {
+  background-color: #8ce34a;  
+  color: rgb(0, 0, 0);   
+}

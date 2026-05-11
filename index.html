@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event managemnt system</title>
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-md navbar-light bg-light sticky-top ">
+    <div class="container-fluid bg-light">
+      <a class="navbar-brand bg-light" href="#">
+        <img class="bg-light " width="250" height="50"
+          src="https://www.zohowebstatic.com/sites/zweb/images/commonroot/zoho-logo-web.svg" alt="" width="30"
+          height="24">
+      </a>
+
+
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Features</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Pricing</a>
+        </li>
+      </ul>
+
+
+
+      <form class="d-flex bg-light ms-auto">
+        <button class="btn btn-outline-success bg-light border border border-dark me-1 " type="submit"
+          style="width: 100px;">Change Language </button>
+        <input class="form-control me-2 bg-light border border-dark f" type="search" placeholder="Search"
+          aria-label="Search">
+        <button class="btn btn-outline-success bg-light  border border border-dark" type="submit">Search</button>
+      </form>
+    </div>
+
+    </div>
+  </nav>
+
+  <!-- main body -->
+  <div class="main_body">
+    <div class="b-main_one ">
+
+      <img class="logo_main_one" src="https://www.zohowebstatic.com/sites/zweb/images/productlogos/backstage-dark.svg"
+        alt="Backstage Logo">
+      <ul class="nav justify-content-end right-gap  ">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Active</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="#">Book Now</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="#">Book Now</a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="main_text_details">
+      <h5 style="color: rgb(161, 241, 13); font-family:Georgia, 'Times New Roman', Times, serif;">ALL-IN-ONE EVENT
+        MANAGEMNT SYSTEM</h5>
+      <h3 class="event-title">
+        <span class="highlight">Craft</span> event,<br>
+        expericne your,<br>
+        audience love
+      </h3>
+      <h4 class="text-white" style="font-size: 25px; font-weight: 300;">
+        Organize, promote, and execute the most unique <br> event—all
+        through Zoho Backstage
+      </h4>
+      <button class="w-60 mt-3 border-0  text-white py-3 "
+        style="width: 50%; background-color: black; font-size: 20px; width: 220px ;height: 60px">Free Demo
+        Now</button>
+    </div>
+
+    <!-- FORM BOOKING BOX
+   -->
+
+    <div class="box_main bg-white p-4">
+
+      <div class="box_main_heading">
+        <h5 class="mt-3 text-dark m-5">Get started with Zoho Backstage</h5>
+      </div>
+
+      <div class="box_main_input">
+
+        <label for="username" class="text-dark">Username</label>
+        <input type="text" id="username" class="form-control mb-3" placeholder="Enter your Username">
+        <label for="usercompany" class="text-dark">Company Name</label>
+        <input type="text" id="usercompany" class="form-control mb-3" placeholder="Enter your Company Name">
+
+        <label for="email" class="text-dark">Email</label>
+        <input type="email" id="email" class="form-control mb-3" placeholder="Enter your Email">
+
+        <label for="password" class="text-dark">Password</label>
+        <input type="password" id="password" class="form-control mb-3" placeholder="Enter your Password">
+
+        <input type="checkbox" id="policy" class="" placeholder="">
+        <label for="policy" class="text-dark small form-check-label">I agree to the Terms of Service and Privacy
+          Policy.</label>
+        <button class="btn btn-primary w-100 mt-3" onclick="booking()">Book Now</button>
+      </div>
+
+      <div class="box_main_sign mt-3 d-flex  justify-content-center align-items-center gap-3">
+        <span>or sign in using </span>
+        <i class="bi bi-google"></i>
+        <i class="bi bi-facebook"></i>
+        <i class="bi bi-github"></i>
+      </div>
+    </div>
+
+  </div>
+  <!-- ?????????? SECONDARY BODY STARTER ?????????? -->
+  <div id="sec_main-body">
+    <div class="sec_main_img">
+      <img src="img/researc.png">
+      <h4>Featured in the Constellation ShortList™ for Event Marketing & Management Software (2020, 2021, 2022,
+        2023,2024)</h4>
+    </div>
+
+    <img class="sec_main_dash" src="img/dasbdoard.png">
+
+  </div>
+
+
+  <!-- ?????????? 3 SECONDARY BODY STARTER ?????????? -->
+  <div id="third_main-body">
+    <div id="show_booking" class="text text-center">
+      <h3 class="m-2">All Bocoking Here</h3>
+      <div class="booking_head ">
+
+
+      </div>
+      <hr>
+    </div>
+  </div>
+
+  <!-- ?????????? 4 Trending events BODY STARTER ?????????? -->
+  <div id="fourth_main-body" style="   background: linear-gradient(90deg, #000000, #000000);  /* blue shade */
+  color: white; margin-top: 10px;" >
+    <div id="trending" class="">
+      <h3 class=" text text-center">Book Trending Events In your city</h3>
+      <div class="booking_trending">
+        <!-- place 1 -->
+        <div class="trend_img">
+          <h5>Jaipur</h5>
+          <img src="https://images.pexels.com/photos/32261823/pexels-photo-32261823.jpeg" alt="Jaipur" width="300px" height="200px">
+          <button>Book now</button>
+        </div>
+        <!-- place 2 -->
+         <div class="trend_img">
+          <h5>Jaipur</h5>
+              <img src="https://images.pexels.com/photos/32261823/pexels-photo-32261823.jpeg" alt="Jaipur" width="300px" height="200px">
+          <button>Book now</button>
+        </div>
+        <!-- place 3 -->
+         <div class="trend_img">
+          <h5>Jaipur</h5>
+              <img src="https://images.pexels.com/photos/32261823/pexels-photo-32261823.jpeg" alt="Jaipur" width="300px" height="200px">
+          <button>Book now</button>
+        </div>
+        <!-- place 4 -->
+         <div class="trend_img">
+          <h5>Jaipur</h5>
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Jaipur" width="300px"
+            height="200px">
+          <button>Book now</button>
+        </div>
+        <!-- place 5 -->
+         <div class="trend_img">
+          <h5>Jaipur</h5>
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Jaipur" width="300px"
+            height="200px">
+          <button>Book now</button>
+        </div>
+        <!-- place 6 -->
+         <div class="trend_img">
+          <h5>Jaipur</h5>
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Jaipur" width="300px"
+            height="200px">
+          <button>Book now</button>
+        </div>
+        <!-- place 7 -->
+         <div class="trend_img">
+          <h5>Jaipur</h5>
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Jaipur" width="300px"
+            height="200px">
+          <button>Book now</button>
+        </div>
+        <!-- place 8 -->
+         <div class="trend_img">
+          <h5>Jaipur</h5>
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Jaipur" width="300px"
+            height="200px">
+          <button>Book now</button>
+        </div>
+        <!-- place 9 -->
+         <div class="trend_img">
+          <h5>Jaipur</h5>
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Jaipur" width="300px"
+            height="200px">
+          <button>Book now</button>
+        </div>
+ <!-- place end -->
+      </div>
+      <hr>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
